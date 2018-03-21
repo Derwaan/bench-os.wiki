@@ -9,3 +9,12 @@ Received:
 - Micro-USB alim x2
 - Micro SD x2
 - Temperature Sensors x2
+
+What we need:
+- Wifi dongles x2
+- Keyboards x2
+- Micro SD - SD Adapters
+
+What we did:
+- Tested Raspberry PI's
+- Flashed raspbian into raspberry26
