@@ -51,6 +51,8 @@ Here are the hardware addresses collected for both of the raspberry pis:
 
 For the I2C, the following packet is required: `i2c-tools` and with it the following tool are available: `i2cdetect`, `i2cget` and `i2cset`. Also, it looks like both of the raspberry are already inside the database of allowed MAC to the DHCP.
 
+Both raspberry pis are upgrade with `Vim` and `i2c-tools`.
+
 ### Next-steps:
 - Contact with the INGI to get fixed IP
 - Test the I2C
